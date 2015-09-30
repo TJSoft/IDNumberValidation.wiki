@@ -10,6 +10,6 @@ As of today, the following validations are implemented:
 # NATIONAL
 ## EUROPE
 ### BELGIUM
-* National Number (person)
-* BIS Number (person)
+* NR Number (person, National Registry number)
+* BIS Number (person, Social Security number for foreign people living or working in Belgium)
 * CBE Number (company, Crossroad Bank of Enterprises)
